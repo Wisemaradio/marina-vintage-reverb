@@ -1,0 +1,4 @@
+44100 Hz impulse OK early=0.0171365 late=1.20881e-17 peak=0.00838229
+48000 Hz impulse OK early=0.0165962 late=1.12266e-17 peak=0.00931651
+96000 Hz impulse OK early=0.010697 late=5.89116e-18 peak=0.0060097
+120-second continuous wet signal min/max=0.48441
