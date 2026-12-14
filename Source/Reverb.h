@@ -7,7 +7,7 @@
 #include <cstddef>
 namespace marina {
 constexpr float pi=3.14159265358979323846f;
-struct Params { float mix=9, pre=25, decay=.8f, size=70, diffusion=85, width=100, low=180, high=6500, mod=12, rate=.45f; int mode=0, color=1; };
+struct Params { float mix=6, pre=20, decay=1.2f, size=100, diffusion=100, width=100, low=120, high=6000, mod=10, rate=1.5f; int mode=2, color=2; };
 struct Delay {
  std::vector<float> data; size_t pos=0;
  void prepare(size_t n){data.assign(n,0);pos=0;}
