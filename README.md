@@ -9,8 +9,9 @@ Plugin de reverberación original para locución, diseñado para Windows x64 y h
 4. Cuando termine correctamente, descargar el artefacto Marina-Vintage-Reverb-Windows-x64. Descomprimir los ZIP hasta obtener la carpeta completa `Marina Vintage Reverb.vst3`.
 5. Copiar esa carpeta completa a `C:\Program Files\Common Files\VST3`. Reescanear plugins en Cantabile y agregar Marina Vintage Reverb. No renombrar ni extraer el binario interno por separado.
 
-## Preset inicial: Marina FM
-Mix 9%, pre-delay 25 ms, decay 0.80 s, size 70%, diffusion 85%, width 100%, low cut 180 Hz, high cut 6500 Hz, modulation depth 12%, rate 0.45 Hz, Chamber, 1980s.
+## Preset inicial: Marina FM Professional
+Mix 6%, pre-delay 20 ms, decay 1.20 s, size 100%, diffusion 100%, width 100%, low cut 120 Hz, high cut 6000 Hz, modulation depth 10%, rate 1.50 Hz, Plate, Modern.
+Referencia acústica: HighFreq 5500 Hz, HighShelf -24 dB, BassFreq 300 Hz, BassMult 1.20x, Attack 50%, Early/Late 100%. El motor actual no ofrece controles independientes para estos parámetros; la difusión global y el filtrado son aproximaciones, no equivalencias exactas.
 
 Si el retorno de efectos está en paralelo con el micrófono seco de la consola, usar Mix 100% y empezar con el fader de retorno abajo; subirlo lentamente. Evitar reenviar el retorno al bus que alimenta el plugin. En una cadena en serie usar Mix bajo (5–12%). Probar fuera del aire antes de utilizarlo en emisión. Los parámetros se guardan con el estado del host. No hay selector de presets adicional todavía.
 
